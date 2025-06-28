@@ -1,19 +1,22 @@
 # Here's a step-by-step guide to installing Git on Windows.
 Here is a quick step-by-step guide to successfully download and run Git on Windows.
+
 ## Prerequisites
 1. Windows 10 or 12
 2. Admin access to install software
 3. Internet connection.
- 
+
+## Downloading Git 
+
 ### 1. Go to the website [https://gitforwindows.org/] and hit download.
 
 ### 2. Once your download is complete, open the downloads section.
 
 Tip: You can use the shortcut 'Ctrl+J' to quickly open the download section of your Windows.
 
-### 3. Click on the .exe. file and give it the permissions.
-
 ## Running the Installer:
+
+### 3. Click on the .exe. file and give it the permissions.
 
 ### 4. Follow all the prompts it gives you. Keep the default settings as they are, unless a major change is required. (Not in our case, we are installing a simple Git version.)
 ### 5. Finish your installation to the last step, as prompted by the installer.

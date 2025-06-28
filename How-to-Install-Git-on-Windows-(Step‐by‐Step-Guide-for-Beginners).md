@@ -29,12 +29,18 @@ Here is a quick step-by-step guide to successfully download and run Git on Windo
 
 ## Checking if Git is installed correctly
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d0008edf-c6bb-40d1-9cfb-64c7a1b6a3ae" alt="Download Git Screenshot" width="600">
+  <img src="https://github.com/user-attachments/assets/c12d6103-dd27-40d3-8023-04298ec43adf" alt="Download Git Screenshot" width="600">
   <br><em>Fig 3: Git Bash</em>
 </p>
 
 1. Once finished installing, let's check if it was done perfectly
 2. Open Git bash, look it up from the start button of your Windows.
 3. In the Git bash window, type (git --version) right after the dollar sign ($) and press Enter.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c12d6103-dd27-40d3-8023-04298ec43adf" alt="Download Git Screenshot" width="600">
+  <br><em>Fig 3: Git Bash</em>
+</p>
+
 4. If you see the version of your Git, it means Git is installed correctly.
 5. You can now close the Git Bash and start using your Git.

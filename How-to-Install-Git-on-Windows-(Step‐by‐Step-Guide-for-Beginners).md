@@ -13,7 +13,7 @@ Here is a quick step-by-step guide to successfully download and run Git on Windo
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d0008edf-c6bb-40d1-9cfb-64c7a1b6a3ae" alt="Download Git Screenshot" width="600">
+  <img src="https://github.com/user-attachments/assets/0517c67c-84dd-49ac-a09b-aaf0698663e5" alt="Download Git Screenshot" width="600">
   <br><em>Fig 2: Git setup file in Downloads folder</em>
 </p>
 

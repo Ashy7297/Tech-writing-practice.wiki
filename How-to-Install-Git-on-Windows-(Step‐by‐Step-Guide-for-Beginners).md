@@ -7,6 +7,10 @@ Here is a quick step-by-step guide to successfully download and run Git on Windo
 3. Internet connection.
 
 ## Downloading Git 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/edfe8b14-1860-4864-bc39-f922d7fdbc62" alt="Download Git Screenshot" width="600">
+</p>
+
 1. Go to the website [https://gitforwindows.org/] and hit download.
 2. Once your download is complete, open the downloads section.
 

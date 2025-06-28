@@ -39,7 +39,7 @@ Here is a quick step-by-step guide to successfully download and run Git on Windo
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c12d6103-dd27-40d3-8023-04298ec43adf" alt="Download Git Screenshot" width="600">
-  <br><em>Fig 3: Git Bash</em>
+  <br><em>Fig 4: Git Bash shows the Git version when Git is correctly installed </em>
 </p>
 
 4. If you see the version of your Git, it means Git is installed correctly.

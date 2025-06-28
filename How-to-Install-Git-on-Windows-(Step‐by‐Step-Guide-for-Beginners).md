@@ -7,24 +7,19 @@ Here is a quick step-by-step guide to successfully download and run Git on Windo
 3. Internet connection.
 
 ## Downloading Git 
+1. Go to the website [https://gitforwindows.org/] and hit download.
+2. Once your download is complete, open the downloads section.
 
-### 1. Go to the website [https://gitforwindows.org/] and hit download.
+>Tip: You can use the shortcut 'Ctrl+J' to quickly open the download section of your Windows.
 
-### 2. Once your download is complete, open the downloads section.
-
-Tip: You can use the shortcut 'Ctrl+J' to quickly open the download section of your Windows.
-
-## Running the Installer:
-
-### 3. Click on the .exe. file and give it the permissions.
-
-### 4. Follow all the prompts it gives you. Keep the default settings as they are, unless a major change is required. (Not in our case, we are installing a simple Git version.)
-### 5. Finish your installation to the last step, as prompted by the installer.
+## Running the Installer
+1. Click on the .exe. file and give it the permissions.
+2. Follow all the prompts it gives you. Keep the default settings as they are, unless a major change is required. (Not in our case, we are installing a simple Git version.)
+3. Finish your installation to the last step, as prompted by the installer.
 
 ## Checking if Git is installed correctly
-
-### 6. Once finished installing, let's check if it was done perfectly
-### 7. Open Git bash, look it up from the start button of your Windows.
-### 8. In the Git bash window, type (git --version) right after the dollar sign ($) and press Enter.
-### 9. If you see the version of your Git, it means Git is installed correctly.
-### 10. You can now close the Git Bash and start using your Git.
+1. Once finished installing, let's check if it was done perfectly
+2. Open Git bash, look it up from the start button of your Windows.
+3. In the Git bash window, type (git --version) right after the dollar sign ($) and press Enter.
+4. If you see the version of your Git, it means Git is installed correctly.
+5. You can now close the Git Bash and start using your Git.

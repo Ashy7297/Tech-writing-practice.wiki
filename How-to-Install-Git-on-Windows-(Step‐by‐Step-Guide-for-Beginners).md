@@ -38,7 +38,7 @@ Here is a quick step-by-step guide to successfully download and run Git on Windo
 3. In the Git bash window, type (git --version) right after the dollar sign ($) and press Enter.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c12d6103-dd27-40d3-8023-04298ec43adf" alt="Download Git Screenshot" width="600">
+  <img src="https://github.com/user-attachments/assets/f3f4ddff-976e-4205-ad4a-04f6cde571d3" alt="Download Git Screenshot" width="600">
   <br><em>Fig 4: Git Bash shows the Git version when Git is correctly installed </em>
 </p>
 
